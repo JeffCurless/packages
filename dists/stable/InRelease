@@ -5,7 +5,7 @@ Origin: JeffCurless
 Label: JeffCurless packages
 Suite: stable
 Codename: stable
-Date: Wed, 16 Dec 2026 01:43:28 UTC
+Date: Wed, 16 Dec 2026 01:44:20 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: Packages built by JeffCurless
@@ -41,17 +41,17 @@ SHA256:
  e9fc1c76a1db9c0e07eb93691127740e6fab24e49ad52c76c8e85825321fa306 143 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEESuZepqhETNiClbGXvqsoawXyFqIFAmsh7MAACgkQvqsoawXy
-FqIkTBAAhSRw86jCqwJEfmHNBr//LsAR/Js1BNLacACI052xlr2FqrqhdAcnzTXT
-+EMJBR+LLaLjLYelJ5tqvYmOMhY57QNQsNYGVE5szFMi8iWdSoNvBq5d+rM82deK
-+9t8F+FlVk94G2QuvrxelUTSxhsCpJ3bccuslm3By4ipE01SYl0fER2i/1RRYJCN
-I8VFzxpudQBkDCuyGE+PllyRSQNjEu0x59Gdv/lAZWPErRRN+S4WRaKAFUZY0kwm
-m/wtD88ULVuEZ0V7JHtidAmFaLH5KRc10PQwo7Rjnxc31uMdTiIhXcnt1liIeEbA
-w9Q/j0OLKqUFJxbUafNpQy+FzmOjaSlv1P42EMN0GjfVcnWcwEaXEY97/+CsB5DN
-AWYfMdvrsUKc+jetO7CR3L7TEe2qpTV+sYV0aewL8/pfIAEG368Or1muIxl70R+s
-AgLwAiaGGKn2h9Nc+rD72pYdtx9IGnI304wuQqfzGWniMGfOSsVCuk0xRGnlxu89
-1/bmHthVP9lnSROc/5M3MevkpTJEXnpRvILCoRwLfNOlsSFXRo3wlncgmh0QPZgP
-j2VRjKog9zFyLTMo8JPKXytgy++XDnKblnJeWnNizz+efFl2Lz2MeweWVbS/I4rr
-aoYAjwa0b1lDmfTboFFjQimYP1AX16w7eXI+RTan5AmSOBEznTA=
-=uJ/h
+iQIzBAEBCgAdFiEESuZepqhETNiClbGXvqsoawXyFqIFAmsh7PQACgkQvqsoawXy
+FqI4yA//QoBRF8z7sojycMT+xzQZY1nChAMnfkdfP31SNP57HZXfXe3dKVYTZLSh
+fRzulIIwT6y+oRz2wKj995Fpvvy44sj4qH0H+MXA79SVcQ0RXgR69yDdmsvswleM
+eKHXgmjMZ9kv1RlY0qLsOfuXehXoK00BYjICP7KTxELOWaVU8wlYjTYD1Tu8g1Cb
+aWUdUemGWfcK7bE/ZEpVCJ2IuAQOrSc+4jQu6DB8tRqVqXsO4GBggHbVQE7AXdnD
+9CyJDNBvwge85v0cUTr1mgu3bOM2xXHTyuUFwXwrnWBW/MbX2wD9KPljJSKe1VNy
++vz+H826UmjLM9X2uAPtADFTGGJbwDNTq/6t9AHKM+7YjG/Uj8o4gq7vMF0oDB5F
+oZPFPvrZkdR2XWi4Ufc/fwIIGfy+2LdikhKEt4bSBjBaWs1wxLSL7tQ9gITTO9/J
+psCGSqXkoScOaxp9hh9dgdbTsBnqee56i6Ii5+cbcpMil5QAbfRmqVtbdWw+xkli
+xoZlPP/x9DO7rMSSTRgUb44J4uN3bos34HSdgjFvp0pqytIhqpC8JWnjxwhxP02u
+rl21v0e9LJUoXTwLGgEMgwkm+nZytpy6p0paoKvAtMZSCTTwSS5bbDN2++qxVBgO
+T8ibR7A6+v9nJdtE/xerXuS9hF3MMS6BgQc7NHcEbx39EIujwgE=
+=f8EU
 -----END PGP SIGNATURE-----
