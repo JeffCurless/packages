@@ -19,19 +19,19 @@ Description: PWM fan control daemon for the piStor Raspberry Pi 5 NAS
  a temperature/speed table in /etc/pistor.conf.
 
 Package: sysmon
-Version: 1.0.5
+Version: 1.0.6
 Architecture: all
 Maintainer: Jeff Curless <jeff@thecurlesses.com>
-Installed-Size: 237
+Installed-Size: 241
 Depends: python3 (>= 3.10), python3-venv, python3-pyqt6, python3-pyqt6.qtcharts, python3-gpiozero, python3-rpi-lgpio, smartmontools, sudo
 Homepage: https://github.com/JeffCurless/sysmon
 Priority: optional
 Section: utils
-Filename: pool/main/s/sysmon/sysmon_1.0.5_all.deb
-Size: 75652
-SHA256: 9a09c333a1ecdf1256a41f58c1fec01ffca408ef9224c7e872659d16af5d2975
-SHA1: ad36052c88e3affc18f4161ccf6960c6d230ac07
-MD5sum: 852b154ebf0c735539e1bd2e31702d56
+Filename: pool/main/s/sysmon/sysmon_1.0.6_all.deb
+Size: 77068
+SHA256: c279e257a4507e5cfe55d02e25aed3bbdf0daf58a6f1dd4ac2d2b050f688b36e
+SHA1: 22a94085efe34987393d3d54e789748a1c4f5bff
+MD5sum: 99c8c56db7d0cbd5c216f57c9aa0f723
 Description: graphical system monitor for Raspberry Pi
  sysmon is a PyQt6 desktop application that shows live rolling charts of
  CPU utilization, disk I/O, network I/O, CPU and drive temperatures, and
