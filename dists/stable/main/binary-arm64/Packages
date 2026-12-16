@@ -1,5 +1,5 @@
 Package: mdreader
-Version: 1.2.0
+Version: 1.2.1
 Architecture: all
 Maintainer: Jeff Curless <jeff@thecurlesses.com>
 Installed-Size: 112
@@ -7,12 +7,12 @@ Depends: python3 (>= 3.10), python3-venv, python3-pyqt6, python3-pyqt6.qtwebengi
 Homepage: https://github.com/JeffCurless/mdReader
 Priority: optional
 Section: text
-Filename: pool/main/m/mdreader/mdreader_1.2.0_all.deb
-Size: 44536
-SHA256: 8400acf3e9f02ad6a1a4245af3dfbe6e6fa6faab0236afe56644ba017a5c6189
-SHA1: f062e2528a9490e42916f80356feb2edac79ecca
-MD5sum: 29a9c2ed32c092c170c200d7d5d0deaa
-Description: viewer for GitHub and Claude flavoured Markdown
+Filename: pool/main/m/mdreader/mdreader_1.2.1_all.deb
+Size: 44796
+SHA256: c987ae544791813ba55cdd6319991daab9c81428da5d92b1c0ed5bdbd069a36a
+SHA1: f6e11959d56a23e9abe8f0b15dcb0bb323867238
+MD5sum: b53e72413ac45de0999e029a8ea0d09c
+Description: viewer for GitHub-flavoured Markdown
  mdReader is a PyQt6 desktop application that renders Markdown files the
  way GitHub shows them: tables, task lists, strikethrough, syntax-highlighted
  code blocks, GitHub alert callouts, heading anchors, automatic links and
