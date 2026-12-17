@@ -69,7 +69,7 @@ Description: graphical system monitor for Raspberry Pi
  uses the Debian-packaged PyQt6 and GPIO libraries.
 
 Package: weather-station
-Version: 1.0.0
+Version: 1.0.1
 Architecture: all
 Maintainer: Jeff Curless <jeff@thecurlesses.com>
 Installed-Size: 368
@@ -78,11 +78,11 @@ Recommends: network-manager
 Homepage: https://github.com/JeffCurless/WeatherStation
 Priority: optional
 Section: misc
-Filename: pool/main/w/weather-station/weather-station_1.0.0_all.deb
-Size: 34736
-SHA256: e33ee7cdf0a6c550bcc93482ee8bbd184260738e20871afe58b8d4711c6ca774
-SHA1: d3090a981cee932942cb4f8fea4858f1223cfe36
-MD5sum: a0e7f1f85f249abe7690f96b180ce977
+Filename: pool/main/w/weather-station/weather-station_1.0.1_all.deb
+Size: 35240
+SHA256: 3ba668fb5476dc397a087c3338aedfbfc1e89c168d629a911b9f5e6d2226b655
+SHA1: 6643d2a2dfa60f123c1a45947362282e4497db3e
+MD5sum: 2e84af2acac6d8c4fb900e0caac4fbe9
 Description: E-ink weather display for a Raspberry Pi and Inky Impression 7.3"
  Shows a 7-day and hourly forecast from Open-Meteo on a Pimoroni Inky
  Impression 7.3" e-ink panel, with four buttons to switch pages and
