@@ -68,3 +68,30 @@ Description: graphical system monitor for Raspberry Pi
  /usr/lib/sysmon/venv, which is created when the package is installed and
  uses the Debian-packaged PyQt6 and GPIO libraries.
 
+Package: weather-station
+Version: 1.0.0
+Architecture: all
+Maintainer: Jeff Curless <jeff@thecurlesses.com>
+Installed-Size: 368
+Depends: python3 (>= 3.9), python3-venv, python3-pip, python3-pil, python3-numpy, python3-gpiozero, python3-lgpio, fonts-dejavu-core, adduser, systemd
+Recommends: network-manager
+Homepage: https://github.com/JeffCurless/WeatherStation
+Priority: optional
+Section: misc
+Filename: pool/main/w/weather-station/weather-station_1.0.0_all.deb
+Size: 34736
+SHA256: e33ee7cdf0a6c550bcc93482ee8bbd184260738e20871afe58b8d4711c6ca774
+SHA1: d3090a981cee932942cb4f8fea4858f1223cfe36
+MD5sum: a0e7f1f85f249abe7690f96b180ce977
+Description: E-ink weather display for a Raspberry Pi and Inky Impression 7.3"
+ Shows a 7-day and hourly forecast from Open-Meteo on a Pimoroni Inky
+ Impression 7.3" e-ink panel, with four buttons to switch pages and
+ locations. Runs as the weather-station systemd service.
+ .
+ Optionally keeps the Pi on the Wi-Fi network named in config.json
+ (weather-station-wifi.service and .timer; needs NetworkManager).
+ .
+ The inky Python library has no Debian package, so installing creates a
+ venv in /opt/weather-station/venv and installs it with pip: the first
+ install needs internet access.
+
