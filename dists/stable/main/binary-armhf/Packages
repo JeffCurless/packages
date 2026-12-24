@@ -95,3 +95,25 @@ Description: E-ink weather display for a Raspberry Pi and Inky Impression 7.3"
  venv in /opt/weather-station/venv and installs it with pip: the first
  install needs internet access.
 
+Package: xrpos
+Version: 0.6.3
+Architecture: all
+Maintainer: Jeff Curless <52426490+JeffCurless@users.noreply.github.com>
+Depends: python3 (>= 3.10), python3-tk, python3-serial
+Installed-Size: 2072
+Homepage: https://github.com/JeffCurless/XRPOS
+Priority: optional
+Section: education
+Filename: pool/main/x/xrpos/xrpos_0.6.3_all.deb
+Size: 1029468
+SHA256: 2c69403aefdc3572befb11be42ad4ec1c2b0b87460c8005356c0ac1c45375260
+SHA1: b7aab102df60643e1593fca4d9224a9fd61c2405
+MD5sum: c47cadf7a188b6c7d452e6e4315d135f
+Description: XRP Studio, XRPOS firmware and the student book
+ XRP Studio is a desktop app for students: they write a program in a small
+ part of Python, watch it run on a simulated XRP robot, then send it to the
+ real robot over USB or WiFi.
+ .
+ Also included: the XRPOS firmware for the XRP Beta controller, in
+ /usr/share/xrpos/firmware, and the student book in /usr/share/xrpos/book.
+
