@@ -26,19 +26,19 @@ Description: viewer for GitHub-flavoured Markdown
  uses the Debian-packaged PyQt6, markdown-it and Pygments libraries.
 
 Package: pibook
-Version: 0.4.0
+Version: 0.4.1
 Architecture: arm64
 Maintainer: PiBook <noreply@localhost>
-Installed-Size: 166016
-Depends: python3 (>= 3.13), python3 (<< 3.14), sudo, util-linux, passwd
+Installed-Size: 166064
+Depends: python3 (>= 3.13), python3 (<< 3.14), sudo, util-linux, passwd, iputils-ping, iproute2
 Recommends: network-manager, rfkill
 Priority: optional
 Section: text
-Filename: pool/main/p/pibook/pibook_0.4.0_arm64.deb
-Size: 43457460
-SHA256: 7fcb1ce60a98134128c79e1d267cad306d169d69e236857cc89ee3f95250f36b
-SHA1: 0c4c99e1aab051a6cfc436268211cc8d3463c164
-MD5sum: d26d5dfea4f11b8261141791362cd6de
+Filename: pool/main/p/pibook/pibook_0.4.1_arm64.deb
+Size: 43462964
+SHA256: 58057a1f8f5b1947195a47889c2573b4083c2eaff595e8750c019f9c9515d4a7
+SHA1: e9b6f9925656159bcddc6487a4e6d3615fb66a7e
+MD5sum: 64d254802b96af794731b284949170ec
 Description: ePaper eReader for Raspberry Pi
  eBook reader for a Raspberry Pi with an Adafruit UC8179 eInk display.
  Includes all Python libraries and fonts it needs.
