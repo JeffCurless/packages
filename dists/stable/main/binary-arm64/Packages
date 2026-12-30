@@ -64,27 +64,28 @@ Description: PWM fan control daemon for the piStor Raspberry Pi 5 NAS
  a temperature/speed table in /etc/pistor.conf.
 
 Package: sysmon
-Version: 1.0.7
-Architecture: all
+Version: 2.0.0
+Architecture: arm64
 Maintainer: Jeff Curless <jeff@thecurlesses.com>
-Installed-Size: 241
-Depends: python3 (>= 3.10), python3-venv, python3-pyqt6, python3-pyqt6.qtcharts, python3-gpiozero, python3-rpi-lgpio, smartmontools, sudo
+Installed-Size: 473
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13)
+Recommends: smartmontools, sudo
 Homepage: https://github.com/JeffCurless/sysmon
 Priority: optional
 Section: utils
-Filename: pool/main/s/sysmon/sysmon_1.0.7_all.deb
-Size: 77532
-SHA256: 11d40c090b4907217d00acd1698962942f6708bc665fe5952f2f9fa3bff8ba36
-SHA1: de7b09af40fa34c0cd93a95a3fa05997e3b15ec5
-MD5sum: aca3868371c0f35d0f359b33ec73e8f3
+Filename: pool/main/s/sysmon/sysmon_2.0.0_arm64.deb
+Size: 141156
+SHA256: 2a6113e2edb38392ea7c0b80202aa50f58878927383bfc26dc4954799d47b355
+SHA1: b334d223c3b8fe72f6cc81dfd85551ec63f910f9
+MD5sum: a606fb9e7f2abf15afdde54a8105b30b
 Description: graphical system monitor for Raspberry Pi
- sysmon is a PyQt6 desktop application that shows live rolling charts of
- CPU utilization, disk I/O, network I/O, CPU and drive temperatures, and
- fan speed, updating every second with 60 seconds of history.
+ sysmon is a desktop application that shows live rolling charts of CPU
+ utilization, disk I/O, network I/O, CPU and drive temperatures, and fan
+ speed, updating every second with 60 seconds of history.
  .
- The application runs from its own Python virtual environment in
- /usr/lib/sysmon/venv, which is created when the package is installed and
- uses the Debian-packaged PyQt6 and GPIO libraries.
+ It is written in C++ with Qt and made to disturb the system it measures as
+ little as possible. smartmontools and sudo are only used for drives whose
+ temperature the kernel doesn't report itself, such as SATA drives.
 
 Package: weather-station
 Version: 1.1.1
